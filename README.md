@@ -1,2 +1,168 @@
-# local-seo-toolkit
-Free local SEO resources, audit checklists, structured data templates and optimization guides for small businesses, developers and digital marketers. Developed by WebHill, a Canadian SEO and web design agency.
+# WebHill Local SEO Toolkit
+
+A free, open-source collection of local SEO resources, optimization checklists, technical SEO recommendations, and practical strategies for small businesses, developers, and digital marketing professionals.
+
+Developed by [WebHill](https://webhill.ca/), a Canadian SEO and web design agency helping businesses improve their online visibility, generate qualified leads, and grow their sales.
+
+## About This Project
+
+Local SEO helps businesses connect with potential customers searching for products and services in their geographic area.
+
+This toolkit provides practical resources to help business owners, developers, and marketers improve website performance, Google Maps visibility, organic search rankings, and lead generation.
+
+## Who Is This Toolkit For?
+
+- Small and medium-sized businesses
+- SEO professionals and digital marketers
+- Website designers and developers
+- HVAC contractors
+- Plumbers and electricians
+- Home improvement companies
+- Law firms
+- Medical and healthcare clinics
+- Local service-based businesses
+
+## Local SEO Audit Checklist
+
+### 1. Google Business Profile Optimization
+
+- [ ] Claim and verify your Google Business Profile.
+- [ ] Select the most relevant primary business category.
+- [ ] Add appropriate secondary categories.
+- [ ] Maintain accurate business contact information.
+- [ ] Add relevant services and service areas.
+- [ ] Upload authentic business and project photos.
+- [ ] Publish helpful business updates.
+- [ ] Encourage genuine customer reviews.
+- [ ] Respond professionally to customer reviews.
+- [ ] Monitor Google Business Profile performance.
+
+### 2. On-Page SEO
+
+- [ ] Conduct keyword and competitor research.
+- [ ] Create dedicated pages for your primary services.
+- [ ] Develop useful content for genuine service areas.
+- [ ] Write unique SEO title tags and meta descriptions.
+- [ ] Optimize H1, H2, and H3 headings.
+- [ ] Improve internal linking.
+- [ ] Add descriptive image alt text.
+- [ ] Include clear calls to action.
+- [ ] Update outdated website content.
+
+### 3. Technical SEO
+
+- [ ] Ensure your website uses HTTPS.
+- [ ] Create and maintain an XML sitemap.
+- [ ] Review robots.txt configurations.
+- [ ] Connect Google Search Console.
+- [ ] Identify and resolve indexing issues.
+- [ ] Fix broken internal links.
+- [ ] Review canonical tags.
+- [ ] Improve Core Web Vitals.
+- [ ] Optimize mobile usability.
+- [ ] Implement relevant structured data.
+- [ ] Configure redirects correctly.
+
+### 4. Local Citations and Backlinks
+
+- [ ] Maintain consistent business name, address, and phone information.
+- [ ] Submit your business to relevant local directories.
+- [ ] Build relationships with local organizations.
+- [ ] Earn relevant industry backlinks.
+- [ ] Publish original, helpful industry content.
+- [ ] Review your backlink profile periodically.
+- [ ] Avoid spammy link-building practices.
+
+### 5. Lead Generation and Conversion Optimization
+
+- [ ] Configure Google Analytics 4.
+- [ ] Implement Google Tag Manager where appropriate.
+- [ ] Track phone call interactions.
+- [ ] Track successful contact form submissions.
+- [ ] Track appointment and booking conversions.
+- [ ] Optimize service page calls to action.
+- [ ] Display authentic customer testimonials.
+- [ ] Monitor qualified leads and conversion rates.
+
+## Local SEO for Canadian Businesses
+
+Businesses across Canada can benefit from a localized SEO strategy that considers geographic search intent, regional competition, customer behaviour, and actual service coverage.
+
+An effective strategy combines:
+
+- Local keyword research
+- Google Business Profile optimization
+- Service and location-specific content
+- Technical website optimization
+- Online reputation management
+- Conversion tracking and reporting
+
+Explore [Local SEO Services in Toronto](https://webhill.ca/local-seo-services/toronto-on/) for additional information about localized search strategies.
+
+## HVAC SEO Best Practices
+
+Heating and cooling companies face unique challenges when generating leads through organic search.
+
+An effective HVAC SEO strategy should include:
+
+- Dedicated furnace, air conditioning, and heat pump service pages.
+- Location-specific content for genuine service areas.
+- Seasonal keyword research and content updates.
+- Google Business Profile optimization.
+- Mobile-friendly emergency service pages.
+- Customer reviews and project testimonials.
+- Online booking and quote request optimization.
+- Phone call and lead tracking.
+
+## Recommended Free Tools
+
+| Tool | Purpose |
+| --- | --- |
+| Google Search Console | Organic search performance and indexing |
+| Google Analytics 4 | Website traffic and conversion analysis |
+| Google Business Profile | Local search and Maps visibility |
+| Google PageSpeed Insights | Website performance analysis |
+| Google Rich Results Test | Structured data validation |
+| Google Keyword Planner | Keyword research |
+| Microsoft Clarity | Website user behaviour analysis |
+
+## Repository Roadmap
+
+The following resources are planned for future releases:
+
+- [x] Local SEO starter checklist
+- [x] Google Business Profile starter checklist
+- [x] Technical SEO starter checklist
+- [ ] Downloadable local SEO audit template
+- [ ] Local business JSON-LD schema templates
+- [ ] HVAC SEO optimization guide
+- [ ] Keyword research spreadsheet
+- [ ] Local citation management template
+- [ ] Google Ads negative keyword lists
+- [ ] Website migration SEO checklist
+
+## About WebHill
+
+WebHill is a Canadian web design and digital marketing agency specializing in SEO, local SEO, website development, Google Ads, and lead generation strategies.
+
+Our approach focuses on building search-friendly websites, improving online visibility, and helping businesses turn website visitors into customers.
+
+Learn more about [WebHill](https://webhill.ca/).
+
+## Contributing
+
+Contributions are welcome from SEO professionals, developers, business owners, and digital marketers.
+
+If you have suggestions, corrections, or additional resources, please open an issue or submit a pull request.
+
+## License
+
+This repository is available under the MIT License. See the LICENSE file for details.
+
+## Disclaimer
+
+The resources provided in this repository are for educational purposes. SEO performance varies depending on competition, location, website quality, implementation, and search engine changes. Specific rankings or results are not guaranteed.
+
+---
+
+Developed and maintained by WebHill, Ontario, Canada.
