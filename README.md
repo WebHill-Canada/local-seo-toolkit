@@ -12,7 +12,7 @@ This toolkit provides practical resources to help business owners, developers, a
 
 ## Available SEO Resources
 
-Explore our free SEO checklists, optimization guides, and technical templates.
+Explore our free SEO checklists, optimization guides, PPC resources, and technical templates.
 
 | Resource | Description |
 | --- | --- |
@@ -21,9 +21,10 @@ Explore our free SEO checklists, optimization guides, and technical templates.
 | [Local Business Schema Template](local-business-schema.json) | A reusable JSON-LD structured data template for local businesses. |
 | [Schema Markup Implementation Guide](schema-markup-guide.md) | Step-by-step instructions for implementing and validating local business structured data. |
 | [Technical SEO Audit Checklist](technical-seo-checklist.md) | A comprehensive technical website audit covering crawlability, indexing, Core Web Vitals, WordPress, structured data, and conversion tracking. |
-| [Local SEO Keyword Research Template](keyword-research-template.csv) | A downloadable CSV template for keyword research, competitor analysis, keyword mapping, ranking tracking, and local SEO campaign planning. |
+| [Local SEO Keyword Research Template](keyword-research-template.csv) | A downloadable CSV template for keyword research, keyword mapping, ranking tracking, and local SEO campaign planning. |
+| [Google Ads Negative Keywords List](google-ads-negative-keywords.md) | Industry-specific negative keyword lists for HVAC, plumbing, electrical, landscaping, construction, legal, healthcare, and digital marketing campaigns. |
 
-The keyword research template can be downloaded and opened in Microsoft Excel or Google Sheets. Replace the illustrative keywords and enter your actual search volume, keyword difficulty, CPC, and ranking data before planning your SEO campaign.
+The keyword research template can be downloaded and opened in Microsoft Excel or Google Sheets.
 
 Additional resources and technical templates will be added as the toolkit develops.
 
@@ -161,7 +162,7 @@ The following roadmap outlines completed resources and planned additions to the 
 - [ ] Comprehensive technical SEO audit checklist
 - [x] [Keyword research spreadsheet](keyword-research-template.csv)
 - [ ] Local citation management template
-- [ ] Google Ads negative keyword lists
+- [x] [Google Ads negative keyword lists](google-ads-negative-keywords.md)
 - [ ] Website migration SEO checklist
 
 ## About WebHill
