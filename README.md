@@ -15,6 +15,7 @@ Explore our free interactive SEO tools developed by WebHill.
 | [Free Robots.txt Generator](https://webhill-canada.github.io/local-seo-toolkit/robots-txt-generator.html) | Create customized robots.txt files with crawler-specific rules, WordPress presets, and XML sitemap URLs. |
 | [Google Review Link & QR Code Generator](https://webhill-canada.github.io/local-seo-toolkit/google-review-link-generator.html) | Generate direct Google review links, downloadable QR codes, and customer review request messages. |
 | [Free FAQ Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/faq-schema-generator.html) | Create FAQPage JSON-LD structured data with customizable questions and answers, live previews, and downloadable schema code. |
+| [Free XML Sitemap Generator](https://webhill-canada.github.io/local-seo-toolkit/xml-sitemap-generator.html) | Generate XML sitemaps and sitemap index files with bulk URL entry, duplicate removal, last-modified dates, validation, and XML downloads. |
 
 All tools are free to use. No registration, subscription, or installation required.
 
