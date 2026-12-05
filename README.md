@@ -1,3 +1,4 @@
+
 # WebHill Local SEO Toolkit
 
 A free, open-source collection of local SEO resources, optimization checklists, technical SEO recommendations, and practical strategies for small businesses, developers, and digital marketing professionals.
@@ -9,6 +10,17 @@ Developed by [WebHill](https://webhill.ca/), a Canadian SEO and web design agenc
 Local SEO helps businesses connect with potential customers searching for products and services in their geographic area.
 
 This toolkit provides practical resources to help business owners, developers, and marketers improve website performance, Google Maps visibility, organic search rankings, and lead generation.
+
+## Available SEO Resources
+
+Explore our free SEO checklists and optimization guides.
+
+| Resource | Description |
+| --- | --- |
+| [HVAC SEO Checklist](hvac-seo-checklist.md) | A comprehensive local SEO and lead generation checklist for heating and cooling companies. |
+| [Google Business Profile Optimization Checklist](google-business-profile-checklist.md) | A practical guide to Google Maps visibility, business profile optimization, reviews, and local lead generation. |
+
+Additional resources and technical templates will be added as the toolkit develops.
 
 ## Who Is This Toolkit For?
 
@@ -36,6 +48,8 @@ This toolkit provides practical resources to help business owners, developers, a
 - [ ] Encourage genuine customer reviews.
 - [ ] Respond professionally to customer reviews.
 - [ ] Monitor Google Business Profile performance.
+
+For a more detailed optimization guide, explore our [Google Business Profile Optimization Checklist](google-business-profile-checklist.md).
 
 ### 2. On-Page SEO
 
@@ -114,6 +128,8 @@ An effective HVAC SEO strategy should include:
 - Online booking and quote request optimization.
 - Phone call and lead tracking.
 
+Explore our comprehensive [HVAC SEO Checklist for Heating & Cooling Companies](hvac-seo-checklist.md) for actionable strategies to improve local search visibility and lead generation.
+
 ## Recommended Free Tools
 
 | Tool | Purpose |
@@ -128,14 +144,16 @@ An effective HVAC SEO strategy should include:
 
 ## Repository Roadmap
 
-The following resources are planned for future releases:
+The following roadmap outlines completed resources and planned additions to the WebHill Local SEO Toolkit.
 
 - [x] Local SEO starter checklist
 - [x] Google Business Profile starter checklist
 - [x] Technical SEO starter checklist
+- [x] [Comprehensive HVAC SEO checklist](hvac-seo-checklist.md)
+- [x] [Google Business Profile optimization guide](google-business-profile-checklist.md)
 - [ ] Downloadable local SEO audit template
 - [ ] Local business JSON-LD schema templates
-- [ ] HVAC SEO optimization guide
+- [ ] Comprehensive technical SEO audit checklist
 - [ ] Keyword research spreadsheet
 - [ ] Local citation management template
 - [ ] Google Ads negative keyword lists
@@ -147,6 +165,8 @@ WebHill is a Canadian web design and digital marketing agency specializing in SE
 
 Our approach focuses on building search-friendly websites, improving online visibility, and helping businesses turn website visitors into customers.
 
+We help local businesses across Ontario and Canada develop digital marketing strategies tailored to their industries, target markets, and business objectives.
+
 Learn more about [WebHill](https://webhill.ca/).
 
 ## Contributing
@@ -157,11 +177,13 @@ If you have suggestions, corrections, or additional resources, please open an is
 
 ## License
 
-This repository is available under the MIT License. See the LICENSE file for details.
+This repository is available under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Disclaimer
 
 The resources provided in this repository are for educational purposes. SEO performance varies depending on competition, location, website quality, implementation, and search engine changes. Specific rankings or results are not guaranteed.
+
+This project is independently developed by WebHill and is not affiliated with or endorsed by Google.
 
 ---
 
