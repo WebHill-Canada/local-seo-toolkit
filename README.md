@@ -17,6 +17,7 @@ Explore our free interactive SEO tools developed by WebHill.
 | [Free FAQ Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/faq-schema-generator.html) | Create FAQPage JSON-LD structured data with customizable questions and answers, live previews, and downloadable schema code. |
 | [Free XML Sitemap Generator](https://webhill-canada.github.io/local-seo-toolkit/xml-sitemap-generator.html) | Generate XML sitemaps and sitemap index files with bulk URL entry, duplicate removal, last-modified dates, validation, and XML downloads. |
 | [Free UTM Campaign URL Builder](https://webhill-canada.github.io/local-seo-toolkit/utm-campaign-url-builder.html) | Generate campaign tracking URLs for Google Analytics 4, Google Ads, social media, email marketing, and referral campaigns. |
+| [Free Local SEO Audit Score Calculator](https://webhill-canada.github.io/local-seo-toolkit/local-seo-audit-calculator.html) | Evaluate local SEO readiness with 21 audit questions, weighted scoring, category breakdowns, prioritized recommendations, and downloadable audit reports. |
 
 All tools are free to use. No registration, subscription, or installation required.
 
