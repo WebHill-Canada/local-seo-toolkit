@@ -8,13 +8,12 @@ Developed by [WebHill](https://webhill.ca/), a Canadian SEO and web design agenc
 
 Explore our free interactive SEO tools developed by WebHill.
 
-### Local Business Schema Generator
+| SEO Tool | Description |
+| --- | --- |
+| [Local Business Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/) | Generate customized JSON-LD structured data for local businesses with individual daily business hours. |
+| [SEO Meta Title & Description Preview](https://webhill-canada.github.io/local-seo-toolkit/seo-meta-preview.html) | Preview desktop and mobile Google search results, check character counts and pixel widths, and generate HTML meta tags. |
 
-Generate customized JSON-LD structured data for local businesses, HVAC contractors, law firms, restaurants, and other service-based businesses.
-
-[Launch the Free Local Business Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/)
-
-No registration, subscription, or installation required.
+All tools are free to use. No registration, subscription, or installation required.
 
 ## About This Project
 
