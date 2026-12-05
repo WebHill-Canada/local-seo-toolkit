@@ -20,13 +20,14 @@ Explore our free SEO checklists, optimization guides, PPC resources, and technic
 | [Google Business Profile Optimization Checklist](google-business-profile-checklist.md) | A practical guide to Google Maps visibility, business profile optimization, reviews, and local lead generation. |
 | [Local Business Schema Template](local-business-schema.json) | A reusable JSON-LD structured data template for local businesses. |
 | [Schema Markup Implementation Guide](schema-markup-guide.md) | Step-by-step instructions for implementing and validating local business structured data. |
-| [Technical SEO Audit Checklist](technical-seo-checklist.md) | A comprehensive technical website audit covering crawlability, indexing, Core Web Vitals, WordPress, structured data, and conversion tracking. |
+| [Technical SEO Audit Checklist](technical-seo-checklist.md) | A comprehensive website audit covering crawlability, indexing, Core Web Vitals, WordPress, structured data, and conversion tracking. |
 | [Local SEO Keyword Research Template](keyword-research-template.csv) | A downloadable CSV template for keyword research, keyword mapping, ranking tracking, and local SEO campaign planning. |
-| [Google Ads Negative Keywords List](google-ads-negative-keywords.md) | Industry-specific negative keyword lists for HVAC, plumbing, electrical, landscaping, construction, legal, healthcare, and digital marketing campaigns. |
+| [Google Ads Negative Keywords List](google-ads-negative-keywords.md) | Industry-specific negative keyword lists for local service business advertising campaigns. |
+| [Website Migration & Redesign SEO Checklist](website-migration-checklist.md) | A comprehensive migration guide covering redirects, DNS, hosting, WordPress, website redesign, and SEO preservation. |
 
 The keyword research template can be downloaded and opened in Microsoft Excel or Google Sheets.
 
-Additional resources and technical templates will be added as the toolkit develops.
+Additional SEO resources, technical templates, and interactive tools will be added as the toolkit develops.
 
 ## Who Is This Toolkit For?
 
@@ -150,20 +151,26 @@ Explore our comprehensive [HVAC SEO Checklist for Heating & Cooling Companies](h
 
 ## Repository Roadmap
 
-The following roadmap outlines completed resources and planned additions to the WebHill Local SEO Toolkit.
+### Completed Resources
 
 - [x] Local SEO starter checklist
-- [x] Google Business Profile starter checklist
-- [x] Technical SEO starter checklist
-- [x] [Comprehensive HVAC SEO checklist](hvac-seo-checklist.md)
+- [x] [HVAC SEO checklist](hvac-seo-checklist.md)
 - [x] [Google Business Profile optimization guide](google-business-profile-checklist.md)
-- [ ] Downloadable local SEO audit template
-- [ ] Local business JSON-LD schema templates
-- [ ] Comprehensive technical SEO audit checklist
-- [x] [Keyword research spreadsheet](keyword-research-template.csv)
-- [ ] Local citation management template
+- [x] [Local Business JSON-LD schema template](local-business-schema.json)
+- [x] [Schema markup implementation guide](schema-markup-guide.md)
+- [x] [Technical SEO audit checklist](technical-seo-checklist.md)
+- [x] [Keyword research template](keyword-research-template.csv)
 - [x] [Google Ads negative keyword lists](google-ads-negative-keywords.md)
-- [ ] Website migration SEO checklist
+- [x] [Website migration SEO checklist](website-migration-checklist.md)
+
+### Planned Resources
+
+- [ ] Downloadable local SEO audit template
+- [ ] Local citation management template
+- [ ] Robots.txt templates
+- [ ] Interactive local business schema generator
+- [ ] Interactive SEO metadata preview tool
+- [ ] GitHub Pages resource website
 
 ## About WebHill
 
