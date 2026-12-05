@@ -12,8 +12,11 @@ Explore our free interactive SEO tools developed by WebHill.
 | --- | --- |
 | [Local Business Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/) | Generate customized JSON-LD structured data for local businesses with individual daily business hours. |
 | [SEO Meta Title & Description Preview](https://webhill-canada.github.io/local-seo-toolkit/seo-meta-preview.html) | Preview desktop and mobile Google search results, check character counts and pixel widths, and generate HTML meta tags. |
+| [Free Robots.txt Generator](https://webhill-canada.github.io/local-seo-toolkit/robots-txt-generator.html) | Create customized robots.txt files with crawler-specific rules, WordPress presets, and XML sitemap URLs. |
 
 All tools are free to use. No registration, subscription, or installation required.
+
+Developed and maintained by [WebHill](https://webhill.ca/).
 
 ## About This Project
 
