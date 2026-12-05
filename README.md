@@ -1,4 +1,3 @@
-
 # WebHill Local SEO Toolkit
 
 A free, open-source collection of local SEO resources, optimization checklists, technical SEO recommendations, and practical strategies for small businesses, developers, and digital marketing professionals.
@@ -13,12 +12,14 @@ This toolkit provides practical resources to help business owners, developers, a
 
 ## Available SEO Resources
 
-Explore our free SEO checklists and optimization guides.
+Explore our free SEO checklists, optimization guides, and technical templates.
 
 | Resource | Description |
 | --- | --- |
 | [HVAC SEO Checklist](hvac-seo-checklist.md) | A comprehensive local SEO and lead generation checklist for heating and cooling companies. |
 | [Google Business Profile Optimization Checklist](google-business-profile-checklist.md) | A practical guide to Google Maps visibility, business profile optimization, reviews, and local lead generation. |
+| [Local Business Schema Template](local-business-schema.json) | A reusable JSON-LD structured data template for local businesses. |
+| [Schema Markup Implementation Guide](schema-markup-guide.md) | Step-by-step instructions for implementing and validating local business structured data. |
 
 Additional resources and technical templates will be added as the toolkit develops.
 
