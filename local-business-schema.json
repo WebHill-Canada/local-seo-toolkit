@@ -1,0 +1,90 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://example.com/#localbusiness",
+  "name": "Your Business Name",
+  "description": "A clear and accurate description of your business, services, and service areas.",
+  "url": "https://example.com/",
+  "logo": "https://example.com/images/logo.png",
+  "image": [
+    "https://example.com/images/business.jpg",
+    "https://example.com/images/team.jpg",
+    "https://example.com/images/project.jpg"
+  ],
+  "telephone": "+1-416-555-0100",
+  "email": "info@example.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Example Street",
+    "addressLocality": "Toronto",
+    "addressRegion": "ON",
+    "postalCode": "YOUR POSTAL CODE",
+    "addressCountry": "CA"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Toronto"
+    },
+    {
+      "@type": "City",
+      "name": "Vaughan"
+    },
+    {
+      "@type": "City",
+      "name": "Richmond Hill"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "10:00",
+      "closes": "14:00"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Business Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Primary Service",
+          "description": "Description of your primary business service."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Secondary Service",
+          "description": "Description of your secondary business service."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Additional Service",
+          "description": "Description of your additional business service."
+        }
+      }
+    ]
+  }
+}
