@@ -159,7 +159,7 @@ The following roadmap outlines completed resources and planned additions to the 
 - [ ] Downloadable local SEO audit template
 - [ ] Local business JSON-LD schema templates
 - [ ] Comprehensive technical SEO audit checklist
-- [ ] Keyword research spreadsheet
+- [x] [Keyword research spreadsheet](keyword-research-template.csv)
 - [ ] Local citation management template
 - [ ] Google Ads negative keyword lists
 - [ ] Website migration SEO checklist
