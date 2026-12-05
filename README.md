@@ -4,6 +4,18 @@ A free, open-source collection of local SEO resources, optimization checklists, 
 
 Developed by [WebHill](https://webhill.ca/), a Canadian SEO and web design agency helping businesses improve their online visibility, generate qualified leads, and grow their sales.
 
+## Free Online SEO Tools
+
+Explore our free interactive SEO tools developed by WebHill.
+
+### Local Business Schema Generator
+
+Generate customized JSON-LD structured data for local businesses, HVAC contractors, law firms, restaurants, and other service-based businesses.
+
+[Launch the Free Local Business Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/)
+
+No registration, subscription, or installation required.
+
 ## About This Project
 
 Local SEO helps businesses connect with potential customers searching for products and services in their geographic area.
