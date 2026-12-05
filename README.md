@@ -6,19 +6,19 @@ Developed by [WebHill](https://webhill.ca/), a Canadian SEO and web design agenc
 
 ## Free Online SEO Tools
 
-Explore our free interactive SEO tools developed by WebHill.
+Explore the [WebHill Free SEO Tools Directory](https://webhill-canada.github.io/local-seo-toolkit/), featuring nine interactive, browser-based SEO tools for businesses, developers, and digital marketing professionals.
 
 | SEO Tool | Description |
 | --- | --- |
-| [Local Business Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/) | Generate customized JSON-LD structured data for local businesses with individual daily business hours. |
-| [SEO Meta Title & Description Preview](https://webhill-canada.github.io/local-seo-toolkit/seo-meta-preview.html) | Preview desktop and mobile Google search results, check character counts and pixel widths, and generate HTML meta tags. |
-| [Free Robots.txt Generator](https://webhill-canada.github.io/local-seo-toolkit/robots-txt-generator.html) | Create customized robots.txt files with crawler-specific rules, WordPress presets, and XML sitemap URLs. |
-| [Google Review Link & QR Code Generator](https://webhill-canada.github.io/local-seo-toolkit/google-review-link-generator.html) | Generate direct Google review links, downloadable QR codes, and customer review request messages. |
-| [Free FAQ Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/faq-schema-generator.html) | Create FAQPage JSON-LD structured data with customizable questions and answers, live previews, and downloadable schema code. |
-| [Free XML Sitemap Generator](https://webhill-canada.github.io/local-seo-toolkit/xml-sitemap-generator.html) | Generate XML sitemaps and sitemap index files with bulk URL entry, duplicate removal, last-modified dates, validation, and XML downloads. |
-| [Free UTM Campaign URL Builder](https://webhill-canada.github.io/local-seo-toolkit/utm-campaign-url-builder.html) | Generate campaign tracking URLs for Google Analytics 4, Google Ads, social media, email marketing, and referral campaigns. |
-| [Free Local SEO Audit Score Calculator](https://webhill-canada.github.io/local-seo-toolkit/local-seo-audit-calculator.html) | Evaluate local SEO readiness with 21 audit questions, weighted scoring, category breakdowns, prioritized recommendations, and downloadable audit reports. |
-| [Free 301 Redirect Generator](https://webhill-canada.github.io/local-seo-toolkit/redirect-generator.html) | Generate Apache .htaccess and Nginx redirect rules with bulk URL mapping, redirect loop detection, validation, and downloadable configurations. |
+| [Local Business Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/local-business-schema-generator.html) | Generate LocalBusiness JSON-LD structured data with individual daily business hours. |
+| [SEO Meta Title & Description Preview](https://webhill-canada.github.io/local-seo-toolkit/seo-meta-preview.html) | Preview desktop and mobile search results and generate HTML meta tags. |
+| [Robots.txt Generator](https://webhill-canada.github.io/local-seo-toolkit/robots-txt-generator.html) | Generate crawler-specific rules, WordPress presets, and sitemap directives. |
+| [Google Review Link & QR Code Generator](https://webhill-canada.github.io/local-seo-toolkit/google-review-link-generator.html) | Generate Google review links, QR codes, and customer review request messages. |
+| [FAQ Schema Generator](https://webhill-canada.github.io/local-seo-toolkit/faq-schema-generator.html) | Create FAQPage JSON-LD structured data with customizable questions and answers. |
+| [XML Sitemap Generator](https://webhill-canada.github.io/local-seo-toolkit/xml-sitemap-generator.html) | Generate XML sitemaps and sitemap index files with URL validation. |
+| [UTM Campaign URL Builder](https://webhill-canada.github.io/local-seo-toolkit/utm-campaign-url-builder.html) | Generate campaign tracking URLs for Google Analytics 4 and digital marketing campaigns. |
+| [Local SEO Audit Score Calculator](https://webhill-canada.github.io/local-seo-toolkit/local-seo-audit-calculator.html) | Evaluate local SEO readiness with weighted scoring and downloadable audit reports. |
+| [301 Redirect Generator](https://webhill-canada.github.io/local-seo-toolkit/redirect-generator.html) | Generate Apache and Nginx redirects with bulk URL mapping and loop detection. |
 
 All tools are free to use. No registration, subscription, or installation required.
 
